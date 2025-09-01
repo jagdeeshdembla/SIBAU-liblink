@@ -39,10 +39,6 @@
             panel1 = new Panel();
             label8 = new Label();
             label9 = new Label();
-            label5 = new Label();
-            label7 = new Label();
-            label2 = new Label();
-            label4 = new Label();
             label3 = new Label();
             label1 = new Label();
             DGV_rbk = new DataGridView();
@@ -140,10 +136,6 @@
             // 
             panel1.Controls.Add(label8);
             panel1.Controls.Add(label9);
-            panel1.Controls.Add(label5);
-            panel1.Controls.Add(label7);
-            panel1.Controls.Add(label2);
-            panel1.Controls.Add(label4);
             panel1.Controls.Add(label3);
             panel1.Controls.Add(label1);
             panel1.Dock = DockStyle.Bottom;
@@ -159,7 +151,7 @@
             label8.BackColor = Color.Transparent;
             label8.Font = new Font("Arial Rounded MT Bold", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label8.ForeColor = Color.Black;
-            label8.Location = new Point(809, 13);
+            label8.Location = new Point(663, 13);
             label8.Name = "label8";
             label8.Size = new Size(22, 24);
             label8.TabIndex = 103;
@@ -172,63 +164,11 @@
             label9.BackColor = Color.Transparent;
             label9.Font = new Font("Arial Rounded MT Bold", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label9.ForeColor = Color.Black;
-            label9.Location = new Point(686, 13);
+            label9.Location = new Point(540, 13);
             label9.Name = "label9";
             label9.Size = new Size(117, 24);
             label9.TabIndex = 102;
             label9.Text = "Total Fine:";
-            // 
-            // label5
-            // 
-            label5.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            label5.AutoSize = true;
-            label5.BackColor = Color.Transparent;
-            label5.Font = new Font("Arial Rounded MT Bold", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label5.ForeColor = Color.Black;
-            label5.Location = new Point(605, 13);
-            label5.Name = "label5";
-            label5.Size = new Size(22, 24);
-            label5.TabIndex = 101;
-            label5.Text = "0";
-            // 
-            // label7
-            // 
-            label7.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            label7.AutoSize = true;
-            label7.BackColor = Color.Transparent;
-            label7.Font = new Font("Arial Rounded MT Bold", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label7.ForeColor = Color.Black;
-            label7.Location = new Point(442, 13);
-            label7.Name = "label7";
-            label7.Size = new Size(160, 24);
-            label7.TabIndex = 100;
-            label7.Text = "Late Returned:";
-            // 
-            // label2
-            // 
-            label2.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            label2.AutoSize = true;
-            label2.BackColor = Color.Transparent;
-            label2.Font = new Font("Arial Rounded MT Bold", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label2.ForeColor = Color.Black;
-            label2.Location = new Point(359, 13);
-            label2.Name = "label2";
-            label2.Size = new Size(22, 24);
-            label2.TabIndex = 99;
-            label2.Text = "0";
-            // 
-            // label4
-            // 
-            label4.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            label4.AutoSize = true;
-            label4.BackColor = Color.Transparent;
-            label4.Font = new Font("Arial Rounded MT Bold", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label4.ForeColor = Color.Black;
-            label4.Location = new Point(252, 13);
-            label4.Name = "label4";
-            label4.Size = new Size(102, 24);
-            label4.TabIndex = 98;
-            label4.Text = "On Time:";
             // 
             // label3
             // 
@@ -237,7 +177,7 @@
             label3.BackColor = Color.Transparent;
             label3.Font = new Font("Arial Rounded MT Bold", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label3.ForeColor = Color.Black;
-            label3.Location = new Point(170, 13);
+            label3.Location = new Point(324, 13);
             label3.Name = "label3";
             label3.Size = new Size(22, 24);
             label3.TabIndex = 97;
@@ -250,7 +190,7 @@
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Arial Rounded MT Bold", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.Black;
-            label1.Location = new Point(31, 13);
+            label1.Location = new Point(185, 13);
             label1.Name = "label1";
             label1.Size = new Size(137, 24);
             label1.TabIndex = 95;
@@ -299,13 +239,9 @@
         private PictureBox pictureBox8;
         private Panel panel1;
         private Label label1;
-        private Label label2;
-        private Label label4;
         private Label label3;
         private Label label8;
         private Label label9;
-        private Label label5;
-        private Label label7;
         private DataGridView DGV_rbk;
     }
 }

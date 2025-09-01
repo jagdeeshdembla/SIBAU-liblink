@@ -21,9 +21,7 @@ namespace SIBAU_liblink
 
             DisplayBooks();
             DisplayTIBooks();
-
-            //  DisplayTBBooks();
-            //  DisplayTRBooks();
+            DisplayTRBooks();
 
 
 
@@ -34,7 +32,7 @@ namespace SIBAU_liblink
         {
             public static int Members;
             public static int Books;
-            public static int Borrowed;
+            public static int Issued;
             public static int Returned;
         }
         public void LoadLibraryReport()
@@ -62,7 +60,7 @@ namespace SIBAU_liblink
             // Step 3: Add each value with its own X-axis label (category)
             series.Points.AddXY("Members", sessionStoreData.Members);
             series.Points.AddXY("Books", sessionStoreData.Books);
-            series.Points.AddXY("Issued", sessionStoreData.Borrowed);
+            series.Points.AddXY("Issued", sessionStoreData.Issued);
             series.Points.AddXY("Returned", sessionStoreData.Returned);
 
             // Step 4: Show values on columns
@@ -169,7 +167,7 @@ namespace SIBAU_liblink
                 DataTable dt = new DataTable();
                 da.Fill(dt);
                 label_tibk.Text = dt.Rows.Count.ToString();
-                sessionStoreData.Borrowed = dt.Rows.Count;
+                sessionStoreData.Issued = dt.Rows.Count;
             }
         }
 

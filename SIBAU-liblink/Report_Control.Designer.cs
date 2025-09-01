@@ -81,7 +81,7 @@
             DTP2.Name = "DTP2";
             DTP2.Size = new Size(200, 23);
             DTP2.TabIndex = 101;
-            DTP2.ValueChanged += dateTimePicker2_ValueChanged;
+            DTP2.KeyDown += DTP2_KeyDown;
             // 
             // label4
             // 
@@ -90,12 +90,11 @@
             label4.BackColor = Color.Transparent;
             label4.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label4.ForeColor = Color.Black;
-            label4.Location = new Point(648, 59);
+            label4.Location = new Point(648, 57);
             label4.Name = "label4";
             label4.Size = new Size(27, 15);
             label4.TabIndex = 100;
             label4.Text = "To:";
-            label4.Click += label4_Click;
             // 
             // pictureBox5
             // 
@@ -115,7 +114,7 @@
             label3.BackColor = Color.Transparent;
             label3.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label3.ForeColor = Color.Black;
-            label3.Location = new Point(394, 58);
+            label3.Location = new Point(394, 57);
             label3.Name = "label3";
             label3.Size = new Size(45, 15);
             label3.TabIndex = 98;
@@ -127,7 +126,7 @@
             DTP1.Name = "DTP1";
             DTP1.Size = new Size(200, 23);
             DTP1.TabIndex = 99;
-            DTP1.ValueChanged += dateTimePicker1_ValueChanged;
+            DTP1.KeyDown += DTP1_KeyDown;
             // 
             // pictureBox2
             // 
@@ -147,12 +146,11 @@
             label5.BackColor = Color.Transparent;
             label5.Font = new Font("Arial Rounded MT Bold", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label5.ForeColor = Color.Black;
-            label5.Location = new Point(132, 58);
+            label5.Location = new Point(132, 57);
             label5.Name = "label5";
             label5.Size = new Size(53, 15);
             label5.TabIndex = 102;
             label5.Text = "Status:";
-            label5.Click += label5_Click;
             // 
             // textBox2
             // 
@@ -179,11 +177,12 @@
             // comboBox1
             // 
             comboBox1.FormattingEnabled = true;
-            comboBox1.Items.AddRange(new object[] { "All", "Issued Books", "Returned Books", "Overdue Books", "Student Wise", "Monthly Report" });
+            comboBox1.Items.AddRange(new object[] { "Issued Books", "Returned Books", "Total Members", "Total Faculty", "Total Students", "Total Staff", "Total Fines" });
             comboBox1.Location = new Point(189, 53);
             comboBox1.Name = "comboBox1";
             comboBox1.Size = new Size(201, 23);
             comboBox1.TabIndex = 103;
+            comboBox1.KeyDown += comboBox1_KeyDown_1;
             // 
             // label6
             // 
@@ -197,7 +196,6 @@
             label6.Size = new Size(147, 28);
             label6.TabIndex = 93;
             label6.Text = "LMS Report";
-            label6.Click += label6_Click;
             // 
             // textBox1
             // 
@@ -236,10 +234,11 @@
             btn_eel.TabIndex = 149;
             btn_eel.Text = "Export to Excel";
             btn_eel.UseVisualStyleBackColor = false;
+            btn_eel.Click += btn_eel_Click;
             // 
             // btn_prt
             // 
-            btn_prt.BackColor = Color.Red;
+            btn_prt.BackColor = Color.Blue;
             btn_prt.Cursor = Cursors.Hand;
             btn_prt.FlatAppearance.BorderSize = 0;
             btn_prt.FlatAppearance.MouseDownBackColor = Color.Transparent;
@@ -252,10 +251,11 @@
             btn_prt.TabIndex = 148;
             btn_prt.Text = "Print";
             btn_prt.UseVisualStyleBackColor = false;
+            btn_prt.Click += btn_prt_Click;
             // 
             // btn_epdf
             // 
-            btn_epdf.BackColor = Color.Green;
+            btn_epdf.BackColor = Color.Blue;
             btn_epdf.Cursor = Cursors.Hand;
             btn_epdf.FlatAppearance.BorderSize = 0;
             btn_epdf.FlatAppearance.MouseDownBackColor = Color.Transparent;
@@ -268,6 +268,7 @@
             btn_epdf.TabIndex = 147;
             btn_epdf.Text = "Export to PDF";
             btn_epdf.UseVisualStyleBackColor = false;
+            btn_epdf.Click += btn_epdf_Click;
             // 
             // DGV_rpt
             // 

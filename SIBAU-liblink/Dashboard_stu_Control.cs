@@ -19,10 +19,10 @@ namespace SIBAU_liblink
         {
             InitializeComponent();
             this.Dock = DockStyle.Fill;
-           // StudentBarChart();
-          //  DisplayTBBooks();
-          //  DisplayTRBooks();
-          //  DisplayFines();
+               StudentBarChart();
+               DisplayTBBooks();
+               DisplayTRBooks();
+               DisplayFines();
         }
         private void StudentBarChart()
         {
@@ -82,7 +82,7 @@ namespace SIBAU_liblink
         }
         public void DisplayTBBooks() 
         {
-            string query = @"SELECT * FROM IssuedBooks WHERE StudentID = @id";
+            string query = @"SELECT * FROM IssueBooks WHERE UserID = @id";
             string dcon = "Data Source=PC;Initial Catalog=Library_Management_System;Integrated Security=True;";
             SqlConnection con = new SqlConnection(dcon);
             SqlDataAdapter adpt = new SqlDataAdapter(query, con);
@@ -95,7 +95,7 @@ namespace SIBAU_liblink
         }
         public void DisplayTRBooks()
         {
-            string query = @"SELECT * FROM ReturnedBooks WHERE StudentID = @id";
+            string query = @"SELECT * FROM ReturnedBooks WHERE UserID = @id";
             string dcon = "Data Source=PC;Initial Catalog=Library_Management_System;Integrated Security=True;";
             SqlConnection con = new SqlConnection(dcon);
             SqlDataAdapter adpt = new SqlDataAdapter(query, con);
@@ -108,7 +108,7 @@ namespace SIBAU_liblink
         }
         public void DisplayFines() 
         {
-            string query = @"SELECT * FROM ReturnedBooks WHERE Fine > 0 AND StudentID = @id";
+            string query = @"SELECT * FROM ReturnedBooks WHERE Fine > 0 AND UserID = @id";
             string dcon = "Data Source=PC;Initial Catalog=Library_Management_System;Integrated Security=True;";
             SqlConnection con = new SqlConnection(dcon);
             SqlDataAdapter adpt = new SqlDataAdapter(query, con);

@@ -39,42 +39,39 @@
             label2 = new Label();
             btn_svcg = new Button();
             panel2 = new Panel();
-            button1 = new Button();
-            pictureBox8 = new PictureBox();
-            pictureBox9 = new PictureBox();
+            panel_top = new Panel();
+            btn_Udtpwd = new Button();
+            EYE3 = new PictureBox();
+            hidden3 = new PictureBox();
             textBox13 = new TextBox();
             label9 = new Label();
-            pictureBox6 = new PictureBox();
-            pictureBox7 = new PictureBox();
+            EYE2 = new PictureBox();
+            hidden2 = new PictureBox();
             textBox12 = new TextBox();
             label8 = new Label();
-            pictureBox5 = new PictureBox();
+            EYE = new PictureBox();
             hidden = new PictureBox();
             textBox11 = new TextBox();
             PD9 = new Label();
             label7 = new Label();
-            label4 = new Label();
-            radioButton2 = new RadioButton();
-            radioButton1 = new RadioButton();
             textBox6 = new TextBox();
             label1 = new Label();
             textBox3 = new TextBox();
             EML7 = new Label();
             textBox4 = new TextBox();
             CMSL6 = new Label();
-            panel_top = new Panel();
-            FN1 = new Label();
             textBox7 = new TextBox();
+            FN1 = new Label();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
             panel2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox8).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox9).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox6).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)hidden).BeginInit();
             panel_top.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)EYE3).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)hidden3).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)EYE2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)hidden2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)EYE).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)hidden).BeginInit();
             SuspendLayout();
             // 
             // label6
@@ -83,7 +80,7 @@
             label6.AutoSize = true;
             label6.BackColor = Color.Transparent;
             label6.Font = new Font("Arial Rounded MT Bold", 24F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label6.ForeColor = Color.Blue;
+            label6.ForeColor = Color.Black;
             label6.Location = new Point(210, 6);
             label6.Name = "label6";
             label6.Size = new Size(247, 37);
@@ -122,12 +119,12 @@
             btn_uppt.TabIndex = 123;
             btn_uppt.Text = "Upload Picture";
             btn_uppt.UseVisualStyleBackColor = false;
+            btn_uppt.Click += btn_uppt_Click;
             // 
             // pictureBox4
             // 
             pictureBox4.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             pictureBox4.BackColor = Color.Transparent;
-            pictureBox4.Image = (Image)resources.GetObject("pictureBox4.Image");
             pictureBox4.Location = new Point(9, 8);
             pictureBox4.Name = "pictureBox4";
             pictureBox4.Size = new Size(212, 150);
@@ -170,7 +167,7 @@
             label2.Name = "label2";
             label2.Size = new Size(62, 20);
             label2.TabIndex = 112;
-            label2.Text = "CMS-ID";
+            label2.Text = "User-ID";
             // 
             // btn_svcg
             // 
@@ -182,35 +179,33 @@
             btn_svcg.FlatAppearance.MouseOverBackColor = Color.Transparent;
             btn_svcg.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btn_svcg.ForeColor = Color.White;
-            btn_svcg.Location = new Point(23, 406);
+            btn_svcg.Location = new Point(49, 342);
             btn_svcg.Name = "btn_svcg";
             btn_svcg.Size = new Size(167, 37);
             btn_svcg.TabIndex = 121;
             btn_svcg.Text = "Save Changes";
             btn_svcg.UseVisualStyleBackColor = false;
+            btn_svcg.Click += btn_svcg_Click;
             // 
             // panel2
             // 
             panel2.BorderStyle = BorderStyle.FixedSingle;
             panel2.Controls.Add(panel_top);
-            panel2.Controls.Add(button1);
-            panel2.Controls.Add(pictureBox8);
+            panel2.Controls.Add(btn_Udtpwd);
+            panel2.Controls.Add(EYE3);
             panel2.Controls.Add(btn_svcg);
-            panel2.Controls.Add(pictureBox9);
+            panel2.Controls.Add(hidden3);
             panel2.Controls.Add(textBox13);
             panel2.Controls.Add(label9);
-            panel2.Controls.Add(pictureBox6);
-            panel2.Controls.Add(pictureBox7);
+            panel2.Controls.Add(EYE2);
+            panel2.Controls.Add(hidden2);
             panel2.Controls.Add(textBox12);
             panel2.Controls.Add(label8);
-            panel2.Controls.Add(pictureBox5);
+            panel2.Controls.Add(EYE);
             panel2.Controls.Add(hidden);
             panel2.Controls.Add(textBox11);
             panel2.Controls.Add(PD9);
             panel2.Controls.Add(label7);
-            panel2.Controls.Add(label4);
-            panel2.Controls.Add(radioButton2);
-            panel2.Controls.Add(radioButton1);
             panel2.Controls.Add(textBox6);
             panel2.Controls.Add(label1);
             panel2.Controls.Add(textBox3);
@@ -224,44 +219,56 @@
             panel2.Size = new Size(646, 516);
             panel2.TabIndex = 112;
             // 
-            // button1
+            // panel_top
             // 
-            button1.BackColor = Color.Blue;
-            button1.BackgroundImageLayout = ImageLayout.Stretch;
-            button1.Cursor = Cursors.Hand;
-            button1.FlatAppearance.BorderSize = 0;
-            button1.FlatAppearance.MouseDownBackColor = Color.Transparent;
-            button1.FlatAppearance.MouseOverBackColor = Color.Transparent;
-            button1.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button1.ForeColor = Color.White;
-            button1.Location = new Point(421, 311);
-            button1.Name = "button1";
-            button1.Size = new Size(167, 37);
-            button1.TabIndex = 129;
-            button1.Text = "Update Password";
-            button1.UseVisualStyleBackColor = false;
+            panel_top.Controls.Add(label6);
+            panel_top.Dock = DockStyle.Top;
+            panel_top.Location = new Point(0, 0);
+            panel_top.Name = "panel_top";
+            panel_top.Size = new Size(644, 50);
+            panel_top.TabIndex = 130;
             // 
-            // pictureBox8
+            // btn_Udtpwd
             // 
-            pictureBox8.Cursor = Cursors.Hand;
-            pictureBox8.Image = (Image)resources.GetObject("pictureBox8.Image");
-            pictureBox8.Location = new Point(599, 266);
-            pictureBox8.Name = "pictureBox8";
-            pictureBox8.Size = new Size(17, 15);
-            pictureBox8.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox8.TabIndex = 128;
-            pictureBox8.TabStop = false;
+            btn_Udtpwd.BackColor = Color.Blue;
+            btn_Udtpwd.BackgroundImageLayout = ImageLayout.Stretch;
+            btn_Udtpwd.Cursor = Cursors.Hand;
+            btn_Udtpwd.FlatAppearance.BorderSize = 0;
+            btn_Udtpwd.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            btn_Udtpwd.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            btn_Udtpwd.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn_Udtpwd.ForeColor = Color.White;
+            btn_Udtpwd.Location = new Point(421, 311);
+            btn_Udtpwd.Name = "btn_Udtpwd";
+            btn_Udtpwd.Size = new Size(167, 37);
+            btn_Udtpwd.TabIndex = 129;
+            btn_Udtpwd.Text = "Update Password";
+            btn_Udtpwd.UseVisualStyleBackColor = false;
+            btn_Udtpwd.Click += btn_Udtpwd_Click;
             // 
-            // pictureBox9
+            // EYE3
             // 
-            pictureBox9.Cursor = Cursors.Hand;
-            pictureBox9.Image = (Image)resources.GetObject("pictureBox9.Image");
-            pictureBox9.Location = new Point(599, 266);
-            pictureBox9.Name = "pictureBox9";
-            pictureBox9.Size = new Size(17, 15);
-            pictureBox9.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox9.TabIndex = 127;
-            pictureBox9.TabStop = false;
+            EYE3.Cursor = Cursors.Hand;
+            EYE3.Image = (Image)resources.GetObject("EYE3.Image");
+            EYE3.Location = new Point(599, 266);
+            EYE3.Name = "EYE3";
+            EYE3.Size = new Size(17, 15);
+            EYE3.SizeMode = PictureBoxSizeMode.Zoom;
+            EYE3.TabIndex = 128;
+            EYE3.TabStop = false;
+            EYE3.Click += EYE3_Click;
+            // 
+            // hidden3
+            // 
+            hidden3.Cursor = Cursors.Hand;
+            hidden3.Image = (Image)resources.GetObject("hidden3.Image");
+            hidden3.Location = new Point(599, 266);
+            hidden3.Name = "hidden3";
+            hidden3.Size = new Size(17, 15);
+            hidden3.SizeMode = PictureBoxSizeMode.Zoom;
+            hidden3.TabIndex = 127;
+            hidden3.TabStop = false;
+            hidden3.Click += hidden3_Click;
             // 
             // textBox13
             // 
@@ -282,27 +289,29 @@
             label9.TabIndex = 125;
             label9.Text = "Confrim Password";
             // 
-            // pictureBox6
+            // EYE2
             // 
-            pictureBox6.Cursor = Cursors.Hand;
-            pictureBox6.Image = (Image)resources.GetObject("pictureBox6.Image");
-            pictureBox6.Location = new Point(598, 201);
-            pictureBox6.Name = "pictureBox6";
-            pictureBox6.Size = new Size(17, 15);
-            pictureBox6.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox6.TabIndex = 124;
-            pictureBox6.TabStop = false;
+            EYE2.Cursor = Cursors.Hand;
+            EYE2.Image = (Image)resources.GetObject("EYE2.Image");
+            EYE2.Location = new Point(598, 201);
+            EYE2.Name = "EYE2";
+            EYE2.Size = new Size(17, 15);
+            EYE2.SizeMode = PictureBoxSizeMode.Zoom;
+            EYE2.TabIndex = 124;
+            EYE2.TabStop = false;
+            EYE2.Click += EYE2_Click;
             // 
-            // pictureBox7
+            // hidden2
             // 
-            pictureBox7.Cursor = Cursors.Hand;
-            pictureBox7.Image = (Image)resources.GetObject("pictureBox7.Image");
-            pictureBox7.Location = new Point(598, 201);
-            pictureBox7.Name = "pictureBox7";
-            pictureBox7.Size = new Size(17, 15);
-            pictureBox7.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox7.TabIndex = 123;
-            pictureBox7.TabStop = false;
+            hidden2.Cursor = Cursors.Hand;
+            hidden2.Image = (Image)resources.GetObject("hidden2.Image");
+            hidden2.Location = new Point(598, 201);
+            hidden2.Name = "hidden2";
+            hidden2.Size = new Size(17, 15);
+            hidden2.SizeMode = PictureBoxSizeMode.Zoom;
+            hidden2.TabIndex = 123;
+            hidden2.TabStop = false;
+            hidden2.Click += hidden2_Click;
             // 
             // textBox12
             // 
@@ -323,16 +332,17 @@
             label8.TabIndex = 121;
             label8.Text = "New Password";
             // 
-            // pictureBox5
+            // EYE
             // 
-            pictureBox5.Cursor = Cursors.Hand;
-            pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
-            pictureBox5.Location = new Point(599, 136);
-            pictureBox5.Name = "pictureBox5";
-            pictureBox5.Size = new Size(17, 15);
-            pictureBox5.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox5.TabIndex = 120;
-            pictureBox5.TabStop = false;
+            EYE.Cursor = Cursors.Hand;
+            EYE.Image = (Image)resources.GetObject("EYE.Image");
+            EYE.Location = new Point(599, 136);
+            EYE.Name = "EYE";
+            EYE.Size = new Size(17, 15);
+            EYE.SizeMode = PictureBoxSizeMode.Zoom;
+            EYE.TabIndex = 120;
+            EYE.TabStop = false;
+            EYE.Click += EYE_Click;
             // 
             // hidden
             // 
@@ -344,6 +354,7 @@
             hidden.SizeMode = PictureBoxSizeMode.Zoom;
             hidden.TabIndex = 119;
             hidden.TabStop = false;
+            hidden.Click += hidden_Click;
             // 
             // textBox11
             // 
@@ -374,40 +385,6 @@
             label7.Size = new Size(132, 20);
             label7.TabIndex = 116;
             label7.Text = "Password Change";
-            // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.Location = new Point(19, 337);
-            label4.Name = "label4";
-            label4.Size = new Size(65, 21);
-            label4.TabIndex = 83;
-            label4.Text = "Gender";
-            // 
-            // radioButton2
-            // 
-            radioButton2.AutoSize = true;
-            radioButton2.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            radioButton2.Location = new Point(111, 366);
-            radioButton2.Name = "radioButton2";
-            radioButton2.Size = new Size(70, 21);
-            radioButton2.TabIndex = 82;
-            radioButton2.TabStop = true;
-            radioButton2.Text = "Female";
-            radioButton2.UseVisualStyleBackColor = true;
-            // 
-            // radioButton1
-            // 
-            radioButton1.AutoSize = true;
-            radioButton1.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            radioButton1.Location = new Point(25, 364);
-            radioButton1.Name = "radioButton1";
-            radioButton1.Size = new Size(56, 21);
-            radioButton1.TabIndex = 81;
-            radioButton1.TabStop = true;
-            radioButton1.Text = "Male";
-            radioButton1.UseVisualStyleBackColor = true;
             // 
             // textBox6
             // 
@@ -459,28 +436,9 @@
             CMSL6.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             CMSL6.Location = new Point(16, 138);
             CMSL6.Name = "CMSL6";
-            CMSL6.Size = new Size(62, 20);
+            CMSL6.Size = new Size(80, 20);
             CMSL6.TabIndex = 72;
-            CMSL6.Text = "CMS-ID";
-            // 
-            // panel_top
-            // 
-            panel_top.Controls.Add(label6);
-            panel_top.Dock = DockStyle.Top;
-            panel_top.Location = new Point(0, 0);
-            panel_top.Name = "panel_top";
-            panel_top.Size = new Size(644, 50);
-            panel_top.TabIndex = 130;
-            // 
-            // FN1
-            // 
-            FN1.AutoSize = true;
-            FN1.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            FN1.Location = new Point(253, 74);
-            FN1.Name = "FN1";
-            FN1.Size = new Size(80, 20);
-            FN1.TabIndex = 114;
-            FN1.Text = "Full Name";
+            CMSL6.Text = "Full Name";
             // 
             // textBox7
             // 
@@ -489,6 +447,16 @@
             textBox7.Name = "textBox7";
             textBox7.Size = new Size(223, 23);
             textBox7.TabIndex = 70;
+            // 
+            // FN1
+            // 
+            FN1.AutoSize = true;
+            FN1.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            FN1.Location = new Point(253, 74);
+            FN1.Name = "FN1";
+            FN1.Size = new Size(62, 20);
+            FN1.TabIndex = 114;
+            FN1.Text = "User-ID";
             // 
             // Profile_stu_Control
             // 
@@ -506,14 +474,14 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
             panel2.ResumeLayout(false);
             panel2.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox8).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox9).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox6).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox7).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
-            ((System.ComponentModel.ISupportInitialize)hidden).EndInit();
             panel_top.ResumeLayout(false);
             panel_top.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)EYE3).EndInit();
+            ((System.ComponentModel.ISupportInitialize)hidden3).EndInit();
+            ((System.ComponentModel.ISupportInitialize)EYE2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)hidden2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)EYE).EndInit();
+            ((System.ComponentModel.ISupportInitialize)hidden).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -527,9 +495,6 @@
         private Label EML7;
         private TextBox textBox6;
         private Label label1;
-        private Label label4;
-        private RadioButton radioButton2;
-        private RadioButton radioButton1;
         private TextBox textBox8;
         private Label label2;
         private TextBox textBox9;
@@ -539,19 +504,19 @@
         private TextBox textBox3;
         private PictureBox pictureBox4;
         private Button btn_uppt;
-        private PictureBox pictureBox6;
-        private PictureBox pictureBox7;
+        private PictureBox EYE2;
+        private PictureBox hidden2;
         private TextBox textBox12;
         private Label label8;
-        private PictureBox pictureBox5;
+        private PictureBox EYE;
         private PictureBox hidden;
         private TextBox textBox11;
         private Label PD9;
-        private PictureBox pictureBox8;
-        private PictureBox pictureBox9;
+        private PictureBox EYE3;
+        private PictureBox hidden3;
         private TextBox textBox13;
         private Label label9;
-        private Button button1;
+        private Button btn_Udtpwd;
         private Panel panel_top;
         private TextBox textBox7;
         private Label FN1;

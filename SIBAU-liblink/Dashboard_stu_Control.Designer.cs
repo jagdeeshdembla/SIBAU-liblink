@@ -46,10 +46,6 @@
             pictureBox8 = new PictureBox();
             label4 = new Label();
             label3 = new Label();
-            pictureBox1 = new PictureBox();
-            label1 = new Label();
-            label10 = new Label();
-            pictureBox3 = new PictureBox();
             Stu_chart = new System.Windows.Forms.DataVisualization.Charting.Chart();
             ((System.ComponentModel.ISupportInitialize)pictureBox6).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
@@ -57,8 +53,6 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox10).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox8).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
             ((System.ComponentModel.ISupportInitialize)Stu_chart).BeginInit();
             SuspendLayout();
             // 
@@ -215,50 +209,6 @@
             label3.TabIndex = 29;
             label3.Text = "Welcome to Dashboard";
             // 
-            // pictureBox1
-            // 
-            pictureBox1.BackColor = Color.FromArgb(41, 128, 185);
-            pictureBox1.Location = new Point(665, 57);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(216, 80);
-            pictureBox1.TabIndex = 43;
-            pictureBox1.TabStop = false;
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.BackColor = Color.FromArgb(41, 128, 185);
-            label1.Font = new Font("Segoe UI Variable Text", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.ForeColor = Color.White;
-            label1.Location = new Point(814, 71);
-            label1.Name = "label1";
-            label1.Size = new Size(58, 16);
-            label1.TabIndex = 84;
-            label1.Text = "Due Days";
-            // 
-            // label10
-            // 
-            label10.AutoSize = true;
-            label10.BackColor = Color.FromArgb(41, 128, 185);
-            label10.Font = new Font("Segoe UI Variable Text", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label10.ForeColor = Color.White;
-            label10.Location = new Point(831, 92);
-            label10.Name = "label10";
-            label10.Size = new Size(24, 28);
-            label10.TabIndex = 85;
-            label10.Text = "0";
-            // 
-            // pictureBox3
-            // 
-            pictureBox3.BackColor = Color.White;
-            pictureBox3.Image = (Image)resources.GetObject("pictureBox3.Image");
-            pictureBox3.Location = new Point(675, 71);
-            pictureBox3.Name = "pictureBox3";
-            pictureBox3.Size = new Size(50, 50);
-            pictureBox3.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox3.TabIndex = 86;
-            pictureBox3.TabStop = false;
-            // 
             // Stu_chart
             // 
             Stu_chart.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
@@ -283,10 +233,6 @@
             BackColor = Color.White;
             BorderStyle = BorderStyle.Fixed3D;
             Controls.Add(Stu_chart);
-            Controls.Add(pictureBox3);
-            Controls.Add(label10);
-            Controls.Add(label1);
-            Controls.Add(pictureBox1);
             Controls.Add(pictureBox6);
             Controls.Add(label_otfs);
             Controls.Add(label8);
@@ -309,8 +255,6 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox10).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox8).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
             ((System.ComponentModel.ISupportInitialize)Stu_chart).EndInit();
             ResumeLayout(false);
             PerformLayout();
@@ -332,10 +276,6 @@
         private PictureBox pictureBox8;
         private Label label4;
         private Label label3;
-        private PictureBox pictureBox1;
-        private Label label1;
-        private Label label10;
-        private PictureBox pictureBox3;
         private System.Windows.Forms.DataVisualization.Charting.Chart Stu_chart;
     }
 }

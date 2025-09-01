@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Return_bks_Control));
             textBox5 = new TextBox();
             label8 = new Label();
@@ -50,17 +51,20 @@
             panel1 = new Panel();
             pictureBox1 = new PictureBox();
             label10 = new Label();
-            label11 = new Label();
-            label12 = new Label();
             comboBox1 = new ComboBox();
             label3 = new Label();
+            button2 = new Button();
+            btn_srt = new Button();
+            pictureBox2 = new PictureBox();
+            timer1 = new System.Windows.Forms.Timer(components);
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
             // textBox5
             // 
-            textBox5.Location = new Point(372, 316);
+            textBox5.Location = new Point(658, 258);
             textBox5.Name = "textBox5";
             textBox5.Size = new Size(199, 23);
             textBox5.TabIndex = 150;
@@ -71,7 +75,7 @@
             label8.BackColor = Color.Transparent;
             label8.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label8.ForeColor = Color.Black;
-            label8.Location = new Point(372, 295);
+            label8.Location = new Point(658, 237);
             label8.Name = "label8";
             label8.Size = new Size(99, 18);
             label8.TabIndex = 151;
@@ -79,7 +83,7 @@
             // 
             // textBox6
             // 
-            textBox6.Location = new Point(109, 316);
+            textBox6.Location = new Point(395, 258);
             textBox6.Name = "textBox6";
             textBox6.Size = new Size(198, 23);
             textBox6.TabIndex = 148;
@@ -90,7 +94,7 @@
             label9.BackColor = Color.Transparent;
             label9.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label9.ForeColor = Color.Black;
-            label9.Location = new Point(109, 295);
+            label9.Location = new Point(395, 237);
             label9.Name = "label9";
             label9.Size = new Size(70, 18);
             label9.TabIndex = 149;
@@ -105,7 +109,7 @@
             btn_clr.FlatAppearance.MouseOverBackColor = Color.Transparent;
             btn_clr.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btn_clr.ForeColor = Color.White;
-            btn_clr.Location = new Point(479, 462);
+            btn_clr.Location = new Point(655, 451);
             btn_clr.Name = "btn_clr";
             btn_clr.Size = new Size(140, 38);
             btn_clr.TabIndex = 147;
@@ -122,7 +126,7 @@
             btn_rtb.FlatAppearance.MouseOverBackColor = Color.Transparent;
             btn_rtb.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btn_rtb.ForeColor = Color.White;
-            btn_rtb.Location = new Point(259, 462);
+            btn_rtb.Location = new Point(435, 451);
             btn_rtb.Name = "btn_rtb";
             btn_rtb.Size = new Size(140, 38);
             btn_rtb.TabIndex = 146;
@@ -132,7 +136,7 @@
             // 
             // DTP2
             // 
-            DTP2.Location = new Point(372, 392);
+            DTP2.Location = new Point(658, 395);
             DTP2.Name = "DTP2";
             DTP2.Size = new Size(200, 23);
             DTP2.TabIndex = 145;
@@ -143,7 +147,7 @@
             label7.BackColor = Color.Transparent;
             label7.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label7.ForeColor = Color.Black;
-            label7.Location = new Point(372, 371);
+            label7.Location = new Point(658, 374);
             label7.Name = "label7";
             label7.Size = new Size(82, 18);
             label7.TabIndex = 144;
@@ -151,7 +155,7 @@
             // 
             // DTP1
             // 
-            DTP1.Location = new Point(109, 392);
+            DTP1.Location = new Point(395, 395);
             DTP1.Name = "DTP1";
             DTP1.Size = new Size(200, 23);
             DTP1.TabIndex = 143;
@@ -162,7 +166,7 @@
             label6.BackColor = Color.Transparent;
             label6.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label6.ForeColor = Color.Black;
-            label6.Location = new Point(109, 371);
+            label6.Location = new Point(395, 374);
             label6.Name = "label6";
             label6.Size = new Size(105, 18);
             label6.TabIndex = 142;
@@ -170,7 +174,7 @@
             // 
             // textBox4
             // 
-            textBox4.Location = new Point(372, 213);
+            textBox4.Location = new Point(657, 186);
             textBox4.Name = "textBox4";
             textBox4.Size = new Size(199, 23);
             textBox4.TabIndex = 140;
@@ -181,7 +185,7 @@
             label5.BackColor = Color.Transparent;
             label5.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label5.ForeColor = Color.Black;
-            label5.Location = new Point(372, 192);
+            label5.Location = new Point(657, 165);
             label5.Name = "label5";
             label5.Size = new Size(85, 18);
             label5.TabIndex = 141;
@@ -189,7 +193,7 @@
             // 
             // textBox3
             // 
-            textBox3.Location = new Point(370, 143);
+            textBox3.Location = new Point(655, 122);
             textBox3.Name = "textBox3";
             textBox3.Size = new Size(199, 23);
             textBox3.TabIndex = 138;
@@ -200,7 +204,7 @@
             label4.BackColor = Color.Transparent;
             label4.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label4.ForeColor = Color.Black;
-            label4.Location = new Point(370, 122);
+            label4.Location = new Point(655, 101);
             label4.Name = "label4";
             label4.Size = new Size(86, 18);
             label4.TabIndex = 139;
@@ -208,7 +212,7 @@
             // 
             // textBox1
             // 
-            textBox1.Location = new Point(109, 214);
+            textBox1.Location = new Point(394, 187);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(198, 23);
             textBox1.TabIndex = 136;
@@ -219,7 +223,7 @@
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.Black;
-            label2.Location = new Point(109, 193);
+            label2.Location = new Point(394, 166);
             label2.Name = "label2";
             label2.Size = new Size(103, 18);
             label2.TabIndex = 137;
@@ -227,7 +231,7 @@
             // 
             // textBox2
             // 
-            textBox2.Location = new Point(109, 144);
+            textBox2.Location = new Point(394, 123);
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(199, 23);
             textBox2.TabIndex = 134;
@@ -238,7 +242,7 @@
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.Black;
-            label1.Location = new Point(109, 123);
+            label1.Location = new Point(394, 102);
             label1.Name = "label1";
             label1.Size = new Size(67, 18);
             label1.TabIndex = 135;
@@ -278,38 +282,12 @@
             label10.TabIndex = 95;
             label10.Text = "Return Books";
             // 
-            // label11
-            // 
-            label11.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            label11.AutoSize = true;
-            label11.BackColor = Color.Transparent;
-            label11.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label11.ForeColor = Color.Blue;
-            label11.Location = new Point(4, 92);
-            label11.Name = "label11";
-            label11.Size = new Size(101, 18);
-            label11.TabIndex = 155;
-            label11.Text = "User Detail:";
-            // 
-            // label12
-            // 
-            label12.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            label12.AutoSize = true;
-            label12.BackColor = Color.Transparent;
-            label12.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label12.ForeColor = Color.Blue;
-            label12.Location = new Point(4, 276);
-            label12.Name = "label12";
-            label12.Size = new Size(104, 18);
-            label12.TabIndex = 156;
-            label12.Text = "Book Detail:";
-            // 
             // comboBox1
             // 
             comboBox1.Cursor = Cursors.Hand;
             comboBox1.FormattingEnabled = true;
             comboBox1.Items.AddRange(new object[] { "BSCS", "BBA", "LITERATURE", "MATHEMATICS", "HISTROY", "REFERENCES", "JOURNALS & MAGAZINES" });
-            comboBox1.Location = new Point(636, 316);
+            comboBox1.Location = new Point(395, 324);
             comboBox1.Name = "comboBox1";
             comboBox1.Size = new Size(198, 23);
             comboBox1.TabIndex = 158;
@@ -320,11 +298,54 @@
             label3.BackColor = Color.Transparent;
             label3.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label3.ForeColor = Color.Black;
-            label3.Location = new Point(633, 295);
+            label3.Location = new Point(392, 303);
             label3.Name = "label3";
             label3.Size = new Size(82, 18);
             label3.TabIndex = 157;
             label3.Text = "Category";
+            // 
+            // button2
+            // 
+            button2.BackColor = Color.Red;
+            button2.Cursor = Cursors.Hand;
+            button2.FlatAppearance.BorderSize = 0;
+            button2.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            button2.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            button2.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button2.ForeColor = Color.White;
+            button2.Location = new Point(180, 300);
+            button2.Name = "button2";
+            button2.Size = new Size(85, 38);
+            button2.TabIndex = 161;
+            button2.Text = "Stop";
+            button2.UseVisualStyleBackColor = false;
+            button2.Click += button2_Click;
+            // 
+            // btn_srt
+            // 
+            btn_srt.BackColor = Color.Green;
+            btn_srt.Cursor = Cursors.Hand;
+            btn_srt.FlatAppearance.BorderSize = 0;
+            btn_srt.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            btn_srt.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            btn_srt.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn_srt.ForeColor = Color.White;
+            btn_srt.Location = new Point(59, 300);
+            btn_srt.Name = "btn_srt";
+            btn_srt.Size = new Size(85, 38);
+            btn_srt.TabIndex = 160;
+            btn_srt.Text = "Scan";
+            btn_srt.UseVisualStyleBackColor = false;
+            btn_srt.Click += btn_srt_Click;
+            // 
+            // pictureBox2
+            // 
+            pictureBox2.BorderStyle = BorderStyle.FixedSingle;
+            pictureBox2.Location = new Point(19, 106);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(292, 170);
+            pictureBox2.TabIndex = 159;
+            pictureBox2.TabStop = false;
             // 
             // Return_bks_Control
             // 
@@ -332,10 +353,11 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             BorderStyle = BorderStyle.Fixed3D;
+            Controls.Add(button2);
+            Controls.Add(btn_srt);
+            Controls.Add(pictureBox2);
             Controls.Add(comboBox1);
             Controls.Add(label3);
-            Controls.Add(label12);
-            Controls.Add(label11);
             Controls.Add(panel1);
             Controls.Add(textBox5);
             Controls.Add(label8);
@@ -360,6 +382,7 @@
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -386,9 +409,11 @@
         private Panel panel1;
         private PictureBox pictureBox1;
         private Label label10;
-        private Label label11;
-        private Label label12;
         private ComboBox comboBox1;
         private Label label3;
+        private Button button2;
+        private Button btn_srt;
+        private PictureBox pictureBox2;
+        private System.Windows.Forms.Timer timer1;
     }
 }

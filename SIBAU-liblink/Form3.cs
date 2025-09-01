@@ -192,5 +192,10 @@ namespace SIBAU_liblink
             path.AddEllipse(0, 0, pictureBox3.Width, pictureBox3.Height);
             pictureBox3.Region = new Region(path);
         }
+
+        private void btn_chb_Click(object sender, EventArgs e)
+        {
+            LoadUserControl(new chatbot());
+        }
     }
 }

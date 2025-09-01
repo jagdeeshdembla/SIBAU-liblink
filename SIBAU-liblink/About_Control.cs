@@ -17,5 +17,15 @@ namespace SIBAU_liblink
             InitializeComponent();
             this.Dock = DockStyle.Fill;
         }
+
+        private void About_Control_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label6_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -237,7 +237,7 @@
             btn_abt.Name = "btn_abt";
             btn_abt.Size = new Size(148, 27);
             btn_abt.TabIndex = 39;
-            btn_abt.Text = "About";
+            btn_abt.Text = "About Us";
             btn_abt.TextAlign = ContentAlignment.MiddleLeft;
             btn_abt.UseVisualStyleBackColor = false;
             btn_abt.Click += btn_abt_Click;

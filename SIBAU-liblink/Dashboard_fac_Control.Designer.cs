@@ -46,10 +46,6 @@
             pictureBox8 = new PictureBox();
             label4 = new Label();
             label3 = new Label();
-            pictureBox15 = new PictureBox();
-            pictureBox1 = new PictureBox();
-            label1 = new Label();
-            label_dds = new Label();
             Fac_chart = new System.Windows.Forms.DataVisualization.Charting.Chart();
             ((System.ComponentModel.ISupportInitialize)pictureBox6).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
@@ -57,8 +53,6 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox10).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox8).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox15).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)Fac_chart).BeginInit();
             SuspendLayout();
             // 
@@ -216,51 +210,6 @@
             label3.TabIndex = 41;
             label3.Text = "Welcome to Dashboard";
             // 
-            // pictureBox15
-            // 
-            pictureBox15.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            pictureBox15.BackColor = Color.FromArgb(41, 128, 185);
-            pictureBox15.Location = new Point(665, 61);
-            pictureBox15.Name = "pictureBox15";
-            pictureBox15.Size = new Size(216, 80);
-            pictureBox15.TabIndex = 81;
-            pictureBox15.TabStop = false;
-            // 
-            // pictureBox1
-            // 
-            pictureBox1.BackColor = Color.White;
-            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(675, 73);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(50, 50);
-            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox1.TabIndex = 82;
-            pictureBox1.TabStop = false;
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.BackColor = Color.FromArgb(41, 128, 185);
-            label1.Font = new Font("Segoe UI Variable Text", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.ForeColor = Color.White;
-            label1.Location = new Point(811, 76);
-            label1.Name = "label1";
-            label1.Size = new Size(58, 16);
-            label1.TabIndex = 83;
-            label1.Text = "Due Days";
-            // 
-            // label_dds
-            // 
-            label_dds.AutoSize = true;
-            label_dds.BackColor = Color.FromArgb(41, 128, 185);
-            label_dds.Font = new Font("Segoe UI Variable Text", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label_dds.ForeColor = Color.White;
-            label_dds.Location = new Point(828, 97);
-            label_dds.Name = "label_dds";
-            label_dds.Size = new Size(24, 28);
-            label_dds.TabIndex = 84;
-            label_dds.Text = "0";
-            // 
             // Fac_chart
             // 
             Fac_chart.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
@@ -285,10 +234,6 @@
             BackColor = Color.White;
             BorderStyle = BorderStyle.Fixed3D;
             Controls.Add(Fac_chart);
-            Controls.Add(label_dds);
-            Controls.Add(label1);
-            Controls.Add(pictureBox1);
-            Controls.Add(pictureBox15);
             Controls.Add(pictureBox6);
             Controls.Add(label9);
             Controls.Add(label_outfs);
@@ -312,8 +257,6 @@
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox10).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox8).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox15).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)Fac_chart).EndInit();
             ResumeLayout(false);
             PerformLayout();
@@ -335,10 +278,6 @@
         private PictureBox pictureBox8;
         private Label label4;
         private Label label3;
-        private PictureBox pictureBox15;
-        private PictureBox pictureBox1;
-        private Label label1;
-        private Label label_dds;
         private System.Windows.Forms.DataVisualization.Charting.Chart Fac_chart;
     }
 }

@@ -52,7 +52,7 @@ namespace SIBAU_liblink
 
         private void btn_rbk_Click(object sender, EventArgs e)
         {
-            LoadUserControl(new Return_bks_fac_Control());
+            LoadUserControl(new DGV());
         }
 
         private void btn_fines_Click(object sender, EventArgs e)

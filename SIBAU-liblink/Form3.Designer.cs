@@ -56,6 +56,7 @@
             panel_Cotainer = new Panel();
             ctms = new ContextMenuStrip(components);
             tsmi_lg = new ToolStripMenuItem();
+            btn_chb = new Button();
             panel_mbar.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
             panel_sbar.SuspendLayout();
@@ -96,7 +97,7 @@
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.White;
-            label2.Location = new Point(829, 10);
+            label2.Location = new Point(854, 10);
             label2.Name = "label2";
             label2.Size = new Size(70, 21);
             label2.TabIndex = 10;
@@ -130,7 +131,7 @@
             btn_notification.FlatAppearance.MouseDownBackColor = Color.Transparent;
             btn_notification.FlatAppearance.MouseOverBackColor = Color.Transparent;
             btn_notification.FlatStyle = FlatStyle.Flat;
-            btn_notification.Location = new Point(787, 8);
+            btn_notification.Location = new Point(812, 8);
             btn_notification.Name = "btn_notification";
             btn_notification.Size = new Size(26, 26);
             btn_notification.TabIndex = 8;
@@ -147,7 +148,7 @@
             btn_email.FlatAppearance.MouseDownBackColor = Color.Transparent;
             btn_email.FlatAppearance.MouseOverBackColor = Color.Transparent;
             btn_email.FlatStyle = FlatStyle.Flat;
-            btn_email.Location = new Point(741, 6);
+            btn_email.Location = new Point(766, 6);
             btn_email.Name = "btn_email";
             btn_email.Size = new Size(30, 30);
             btn_email.TabIndex = 7;
@@ -202,6 +203,7 @@
             panel_sbar.BackgroundImage = (Image)resources.GetObject("panel_sbar.BackgroundImage");
             panel_sbar.BackgroundImageLayout = ImageLayout.Stretch;
             panel_sbar.BorderStyle = BorderStyle.Fixed3D;
+            panel_sbar.Controls.Add(btn_chb);
             panel_sbar.Controls.Add(btn_abt);
             panel_sbar.Controls.Add(pictureBox14);
             panel_sbar.Controls.Add(btn_prf);
@@ -238,7 +240,7 @@
             btn_abt.Name = "btn_abt";
             btn_abt.Size = new Size(149, 27);
             btn_abt.TabIndex = 25;
-            btn_abt.Text = "About";
+            btn_abt.Text = "About Us";
             btn_abt.TextAlign = ContentAlignment.MiddleLeft;
             btn_abt.UseVisualStyleBackColor = false;
             btn_abt.Click += btn_abt_Click;
@@ -475,6 +477,25 @@
             tsmi_lg.Text = "Logout";
             tsmi_lg.Click += tsmi_lg_Click;
             // 
+            // btn_chb
+            // 
+            btn_chb.BackColor = Color.Transparent;
+            btn_chb.Cursor = Cursors.Hand;
+            btn_chb.FlatAppearance.BorderSize = 0;
+            btn_chb.FlatAppearance.MouseDownBackColor = Color.Transparent;
+            btn_chb.FlatAppearance.MouseOverBackColor = Color.Transparent;
+            btn_chb.FlatStyle = FlatStyle.Flat;
+            btn_chb.Font = new Font("Microsoft YaHei UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btn_chb.ForeColor = Color.White;
+            btn_chb.ImageAlign = ContentAlignment.MiddleLeft;
+            btn_chb.Location = new Point(5, 331);
+            btn_chb.Name = "btn_chb";
+            btn_chb.Size = new Size(182, 27);
+            btn_chb.TabIndex = 26;
+            btn_chb.Text = "ChatBot";
+            btn_chb.UseVisualStyleBackColor = false;
+            btn_chb.Click += btn_chb_Click;
+            // 
             // Form3
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -531,5 +552,6 @@
         private ContextMenuStrip ctms;
         private ToolStripMenuItem tsmi_lg;
         private Label label2;
+        private Button btn_chb;
     }
 }

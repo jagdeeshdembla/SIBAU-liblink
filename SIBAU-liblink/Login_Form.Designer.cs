@@ -157,6 +157,7 @@
             label4.Size = new Size(99, 13);
             label4.TabIndex = 18;
             label4.Text = "Forget Password?";
+            label4.Click += label4_Click;
             label4.MouseEnter += label4_MouseEnter;
             label4.MouseLeave += label4_MouseLeave;
             // 

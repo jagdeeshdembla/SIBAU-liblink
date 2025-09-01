@@ -19,9 +19,9 @@ namespace SIBAU_liblink
         {
             InitializeComponent();
             this.Dock = DockStyle.Fill;
-            // FacultyBarChart();
-            // DisplayTBBooks();
-            // DisplayTRBooks();
+            FacultyBarChart();
+            DisplayTBBooks();
+            DisplayTRBooks();
         }
 
         private void FacultyBarChart()
@@ -87,7 +87,7 @@ namespace SIBAU_liblink
         }
         public void DisplayTBBooks()
         {
-            string query = @"SELECT * FROM IssuedBooks WHERE StudentID = @id";
+            string query = @"SELECT * FROM IssueBooks WHERE UserID = @id";
             string dcon = "Data Source=PC;Initial Catalog=Library_Management_System;Integrated Security=True;";
             SqlConnection con = new SqlConnection(dcon);
             SqlDataAdapter adpt = new SqlDataAdapter(query, con);
@@ -100,7 +100,7 @@ namespace SIBAU_liblink
         }
         public void DisplayTRBooks()
         {
-            string query = @"SELECT * FROM returnedBooks WHERE StudentID = @id";
+            string query = @"SELECT * FROM ReturnedBooks WHERE UserID = @id";
             string dcon = "Data Source=PC;Initial Catalog=Library_Management_System;Integrated Security=True;";
             SqlConnection con = new SqlConnection(dcon);
             SqlDataAdapter adpt = new SqlDataAdapter(query, con);

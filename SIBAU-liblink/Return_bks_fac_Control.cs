@@ -12,17 +12,17 @@ using static SIBAU_liblink.Login_Form;
 
 namespace SIBAU_liblink
 {
-    public partial class Return_bks_fac_Control : UserControl
+    public partial class DGV : UserControl
     {
-        public Return_bks_fac_Control()
+        public DGV()
         {
             InitializeComponent();
             this.Dock = DockStyle.Fill;
-           // returnedBook();
+            ReturnedBook();
         }
-        private void returnedBook()
+        private void ReturnedBook()
         {
-            string query = @"SELECT BookID, BookName, ReturnDate,DueDate,Fine  FROM returnedBooks WHERE StudentID = @id";
+            string query = @"SELECT BookID, BookName, ReturnDate,DueDate,Fine  FROM ReturnedBooks WHERE UserID = @id";
             string dcon = "Data Source=PC;Initial Catalog=Library_Management_System;Integrated Security=True;";
             SqlConnection con = new SqlConnection(dcon);
             SqlDataAdapter adpt = new SqlDataAdapter(query, con);
@@ -50,9 +50,6 @@ namespace SIBAU_liblink
             DGV_rbk.ColumnHeadersDefaultCellStyle.Font = new Font("Segoe UI", 12, FontStyle.Bold);
         }
 
-        private void DGV_rbk_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        {
-
-        }
+        
     }
 }

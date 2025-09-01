@@ -156,11 +156,6 @@ namespace SIBAU_liblink
 
         }
 
-        private void btn_add_Click(object sender, EventArgs e)
-        {
-
-        }
-
         private void DGV_MACTS_CellPainting(object sender, DataGridViewCellPaintingEventArgs e)
         {
             if (e.RowIndex < 0 || e.ColumnIndex < 0 || DGV_MACTS.Columns[e.ColumnIndex].Name != "Action")

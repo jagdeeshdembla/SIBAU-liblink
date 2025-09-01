@@ -9,6 +9,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Security.Cryptography;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace SIBAU_liblink
 {
@@ -38,23 +39,30 @@ namespace SIBAU_liblink
             }
         }
 
-        public static class sessionData 
+        public static class sessionData
         {
             public static string UserID;
             public static string UserfName;
-            public static Image  profile;
-            
+            public static Image profile;
+
         }
 
 
         private void button1_Click(object sender, EventArgs e)
         {
+            if (string.IsNullOrWhiteSpace(textBox1.Text) ||
+                string.IsNullOrWhiteSpace(textBox2.Text))
+
+            {
+                MessageBox.Show("Please fill all the required fields.", "Missing Data", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return; // Stop saving if data is missing
+            }
             String password = textBox2.Text;
             String hashedPassword = HashPassword(password);
 
             String dcon = "Data Source=PC;Initial Catalog=Library_Management_System;Integrated Security=True;";
             SqlConnection con = new SqlConnection(dcon);
-            SqlCommand cmd = new SqlCommand("select * from UserInfo where UserID = '" + textBox1.Text + "'and Password = '" +hashedPassword + "'", con);
+            SqlCommand cmd = new SqlCommand("select * from UserInfo where UserID = '" + textBox1.Text + "'and Password = '" + hashedPassword + "'", con);
             SqlDataAdapter apdt = new SqlDataAdapter(cmd);
             DataTable dt = new DataTable();
             apdt.Fill(dt);
@@ -100,7 +108,7 @@ namespace SIBAU_liblink
                             f3.Show();
                             this.Close();
                         }
-                        else if(dt.Rows[i][6].ToString() == "Faculty")
+                        else if (dt.Rows[i][6].ToString() == "Faculty")
                         {
                             Form4 f4 = new Form4();
                             f4.Show();
@@ -208,12 +216,20 @@ namespace SIBAU_liblink
 
         private void textBox2_TextChanged(object sender, EventArgs e)
         {
-           
+
         }
 
         private void Login_Form_Load(object sender, EventArgs e)
         {
-           
+
+        }
+
+        private void label4_Click(object sender, EventArgs e)
+        {
+            Forgetpassword forget = new Forgetpassword();
+            forget.Show();
+            Login_Form login = new Login_Form();    
+            login.Close();
         }
     }
 }

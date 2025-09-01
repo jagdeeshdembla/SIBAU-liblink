@@ -18,12 +18,12 @@ namespace SIBAU_liblink
         {
             InitializeComponent();
             this.Dock = DockStyle.Fill;
-            //IssuedBook();
+            IssuedBook();
 
         }
         private void IssuedBook()
         {
-            string query = @"SELECT BookID, BookName, IssueDate,DueDate  FROM IssuedBooks WHERE StudentID = @id";
+            string query = @"SELECT BookID, BookName, IssueDate,DueDate  FROM IssueBooks WHERE UserID = @id";
             string dcon = "Data Source=PC;Initial Catalog=Library_Management_System;Integrated Security=True;";
             SqlConnection con = new SqlConnection(dcon);
             SqlDataAdapter adpt = new SqlDataAdapter(query, con);

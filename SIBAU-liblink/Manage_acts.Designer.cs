@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Manage_acts));
-            btn_add = new Button();
             label3 = new Label();
             pictureBox8 = new PictureBox();
             panel_top = new Panel();
@@ -38,24 +37,6 @@
             panel_top.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)DGV_MACTS).BeginInit();
             SuspendLayout();
-            // 
-            // btn_add
-            // 
-            btn_add.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            btn_add.BackColor = Color.Blue;
-            btn_add.Cursor = Cursors.Hand;
-            btn_add.FlatAppearance.BorderSize = 0;
-            btn_add.FlatAppearance.MouseDownBackColor = Color.Transparent;
-            btn_add.FlatAppearance.MouseOverBackColor = Color.Transparent;
-            btn_add.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btn_add.ForeColor = Color.White;
-            btn_add.Location = new Point(780, 42);
-            btn_add.Name = "btn_add";
-            btn_add.Size = new Size(97, 30);
-            btn_add.TabIndex = 105;
-            btn_add.Text = "Add User";
-            btn_add.UseVisualStyleBackColor = false;
-            btn_add.Click += btn_add_Click;
             // 
             // label3
             // 
@@ -85,7 +66,6 @@
             // panel_top
             // 
             panel_top.Controls.Add(pictureBox8);
-            panel_top.Controls.Add(btn_add);
             panel_top.Controls.Add(label3);
             panel_top.Dock = DockStyle.Top;
             panel_top.Location = new Point(0, 0);
@@ -124,7 +104,6 @@
         #endregion
         private Label label3;
         private PictureBox pictureBox8;
-        private Button btn_add;
         private Panel panel_top;
         private DataGridView DGV_MACTS;
     }

@@ -281,7 +281,7 @@
             btn_bbk.Name = "btn_bbk";
             btn_bbk.Size = new Size(155, 27);
             btn_bbk.TabIndex = 13;
-            btn_bbk.Text = "Fines Books";
+            btn_bbk.Text = "Total Fines";
             btn_bbk.TextAlign = ContentAlignment.MiddleLeft;
             btn_bbk.UseVisualStyleBackColor = false;
             btn_bbk.Click += btn_bbk_Click;
@@ -380,7 +380,7 @@
             btn_abt.Name = "btn_abt";
             btn_abt.Size = new Size(150, 27);
             btn_abt.TabIndex = 21;
-            btn_abt.Text = "About";
+            btn_abt.Text = "About Us";
             btn_abt.TextAlign = ContentAlignment.MiddleLeft;
             btn_abt.UseVisualStyleBackColor = false;
             btn_abt.Click += btn_abt_Click;

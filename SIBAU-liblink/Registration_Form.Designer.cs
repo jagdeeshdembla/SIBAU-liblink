@@ -118,8 +118,6 @@
             // pictureBox4
             // 
             pictureBox4.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            pictureBox4.BackColor = Color.Transparent;
-            pictureBox4.Image = (Image)resources.GetObject("pictureBox4.Image");
             pictureBox4.Location = new Point(307, 356);
             pictureBox4.Name = "pictureBox4";
             pictureBox4.Size = new Size(91, 70);

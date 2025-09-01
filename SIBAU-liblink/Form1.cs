@@ -33,7 +33,7 @@ namespace SIBAU_liblink
             // 
             pictureBox1.BorderStyle = BorderStyle.FixedSingle;
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(1, 1);
+            pictureBox1.Location = new Point(2, 2);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(129, 83);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
@@ -49,7 +49,7 @@ namespace SIBAU_liblink
             btn_lg.FlatAppearance.MouseDownBackColor = Color.Transparent;
             btn_lg.FlatAppearance.MouseOverBackColor = Color.Transparent;
             btn_lg.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btn_lg.Location = new Point(899, 1);
+            btn_lg.Location = new Point(897, 2);
             btn_lg.Name = "btn_lg";
             btn_lg.Size = new Size(89, 34);
             btn_lg.TabIndex = 3;
@@ -68,7 +68,7 @@ namespace SIBAU_liblink
             btn_su.FlatAppearance.MouseDownBackColor = Color.Transparent;
             btn_su.FlatAppearance.MouseOverBackColor = Color.Transparent;
             btn_su.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btn_su.Location = new Point(992, 1);
+            btn_su.Location = new Point(992, 2);
             btn_su.Name = "btn_su";
             btn_su.Size = new Size(89, 34);
             btn_su.TabIndex = 4;
@@ -109,11 +109,11 @@ namespace SIBAU_liblink
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Viner Hand ITC", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.White;
-            label2.Location = new Point(207, 4);
+            label2.Location = new Point(57, 4);
             label2.Name = "label2";
-            label2.Size = new Size(612, 39);
+            label2.Size = new Size(858, 39);
             label2.TabIndex = 0;
-            label2.Text = "\"Developed By : Vandna Jeswani and Jagdeesh Dembla\" ";
+            label2.Text = "\"Developed By : Vandna Jeswani and Jagdeesh Dembla\"\r\n ";
             label2.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // Form1

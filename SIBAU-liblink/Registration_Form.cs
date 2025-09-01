@@ -196,6 +196,20 @@ namespace SIBAU_liblink
         }
         private void button1_Click(object sender, EventArgs e)
         {
+            if (string.IsNullOrWhiteSpace(textBox5.Text) ||
+                string.IsNullOrWhiteSpace(textBox7.Text) ||
+                string.IsNullOrWhiteSpace(textBox4.Text) ||
+                string.IsNullOrWhiteSpace(textBox3.Text) ||
+                string.IsNullOrWhiteSpace(textBox2.Text) ||
+                string.IsNullOrWhiteSpace(textBox1.Text) ||
+                comboBox1.SelectedItem.ToString() == "(Select type)" ||
+                (!radioButton1.Checked && !radioButton2.Checked)
+                )
+
+            {
+                MessageBox.Show("Please fill all the required fields.", "Missing Data", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return; // Stop saving if data is missing
+            }
             String password = textBox2.Text;
             String hashedPassword = HashPassword(password);
             String comfrim_password = textBox1.Text;

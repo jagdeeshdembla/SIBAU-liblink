@@ -30,7 +30,7 @@ namespace SIBAU_liblink
         private void UserInfo()
         {
     
-           string query = "SELECT UserID,FullName Email,Department, UserType, Gender FROM UserInfo WHERE UserType = 'Student' OR UserType = 'Faculty'";
+           string query = "SELECT UserID,FullName Email,Department, UserType, Gender FROM UserInfo WHERE UserType = 'Student' OR UserType = 'Faculty' OR UserType = 'Staff'";
            string dcon = "Data Source=PC;Initial Catalog=Library_Management_System;Integrated Security=True;";
             SqlConnection con = new SqlConnection(dcon);
             con.Open();
